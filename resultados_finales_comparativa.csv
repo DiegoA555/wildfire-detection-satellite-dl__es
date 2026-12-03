@@ -1,0 +1,5 @@
+Modelo,Parámetros totales,Parámetros entrenables,Accuracy (%),Balanced Acc (%),Precision (%),Recall (%),F1-Score (%),F1-Macro (%),ROC-AUC,FN (Incendios perdidos),FP (Falsas alarmas),Entrenamiento (min),Inferencia (ms/img)
+0. MLP (Baseline),3180161,3179393,90.38,89.88,88.69,94.65,91.57,90.18,0.968,186,420,1.31,0.33
+1. CNN desde cero,423265,422049,97.24,97.32,98.42,96.55,97.48,97.21,0.9934,120,54,17.58,0.615
+2. ResNet50 (Transfer),23850497,262529,98.49,98.54,99.19,98.07,98.63,98.48,0.9987,67,28,15.4,2.945
+3. EfficientNetB0 (FineTune),4214052,1647585,98.67,98.71,99.25,98.33,98.79,98.65,0.9989,58,26,13.46,2.042
